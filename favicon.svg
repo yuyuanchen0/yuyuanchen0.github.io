@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="YC">
+  <rect width="64" height="64" rx="12" fill="#fbfcfb"/>
+  <rect x="7" y="7" width="50" height="50" rx="9" fill="none" stroke="#d8ddd9" stroke-width="2"/>
+  <text x="32" y="39" text-anchor="middle" fill="#1d2428" font-family="Georgia, serif" font-size="25" font-weight="700">YC</text>
+  <path d="M18 46h28" stroke="#7f2d3a" stroke-width="3" stroke-linecap="round"/>
+</svg>

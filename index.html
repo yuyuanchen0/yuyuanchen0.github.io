@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Personal website for Yuyuan Chen, math PhD student at Harvard University."
+    />
+    <title>Yuyuan Chen</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,slnt,wght@8..144,-10..0,300..700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">about</a>
+        <a href="#news">news</a>
+        <a href="#papers">publications</a>
+        <a href="misc.html">misc</a>
+      </nav>
+    </header>
+
+    <main id="top" class="page-shell">
+      <section id="about" class="intro-grid" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <h1 id="intro-title"><span>Yuyuan</span> Chen</h1>
+          <p>
+            I am a first-year math <strong>PhD student</strong> at <a href="https://www.harvard.edu/">Harvard University</a>, where I am fortunate to be advised by
+            <a href="https://malbergo.me/">Michael Albergo</a>. I am interested
+            in generative modeling and in designing principled, scalable
+            algorithms for generative systems, including flow and diffusion
+            models, robotics, and new alternatives to current generative
+            paradigms.
+          </p>
+          <p>
+            Before Harvard, I completed a joint <strong>BA-MS in mathematics</strong> 
+            <em>summa cum laude</em> at the <a href="https://www.uchicago.edu/en">University of Chicago</a>, with a minor
+            in computer science. During my undergraduate years, I worked mainly
+            on geometry and topology.
+          </p>
+        </div>
+
+        <aside class="profile-panel" aria-label="Contact information">
+          <div class="portrait-frame">
+            <img
+              class="portrait"
+              src="assets/pic.jpg"
+              alt="Portrait of Yuyuan Chen"
+              width="240"
+              height="280"
+            />
+          </div>
+          <div class="profile-info">
+            <p>yuyuanchen [at] math.harvard.edu</p>
+            <p>Harvard University<br />Department of Mathematics</p>
+            <p>Science Center 431a</p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="news" class="section" aria-labelledby="news-title">
+        <div class="section-heading">
+          <h2 id="news-title">news</h2>
+          <a class="small-link" href="#top">top</a>
+        </div>
+        <ol class="news-list">
+          <li>
+            <time datetime="2026-05">May 2026</time>
+            <span>
+              I am starting as a research intern at
+              <a href="https://fortyfive.ai/">FortyFive Labs</a> this
+              summer.
+            </span>
+          </li>
+          <li>
+            <time datetime="2026-04">Apr 2026</time>
+            <span>
+              Our paper
+              <a href="https://arxiv.org/abs/2604.18739">Discrete Tilt Matching</a>
+              was accepted to ICML 2026.
+            </span>
+          </li>
+          <li>
+            <time datetime="2025-09">Sep 2025</time>
+            <span>
+              I am starting as a PhD student at Harvard University, advised by
+              <a href="https://malbergo.me/">Michael Albergo</a>.
+            </span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="papers" class="section" aria-labelledby="papers-title">
+        <div class="section-heading">
+          <h2 id="papers-title">selected publications</h2>
+          <a class="small-link" href="#top">top</a>
+        </div>
+
+        <article class="paper">
+          <div class="paper-body">
+            <h3><strong>Discrete Tilt Matching</strong></h3>
+            <p class="authors">
+              <strong>Yuyuan Chen*</strong>, Shiyi Wang*, Peter Potaptchik,
+              Jaeyeon Kim, Michael S. Albergo
+            </p>
+            <p class="paper-periodical"><em>ICML 2026</em></p>
+            <p class="paper-summary">
+              A likelihood-free fine-tuning method for masked diffusion language
+              models that matches local unmasking posteriors under reward
+              tilting, with control variates for improved stability.
+            </p>
+            <div class="paper-links" aria-label="Discrete Tilt Matching links">
+              <a href="https://arxiv.org/abs/2604.18739">arXiv</a>
+              <a href="https://github.com/yuyuanchen0/dtm">Code</a>
+            </div>
+            <pre id="bib-dtm" class="bibtex" hidden><code>@inproceedings{chen2026discretetiltmatching,
+  title = {Discrete Tilt Matching},
+  author = {Chen, Yuyuan and Wang, Shiyi and Potaptchik, Peter and Kim, Jaeyeon and Albergo, Michael S.},
+  booktitle = {International Conference on Machine Learning},
+  year = {2026}
+}</code></pre>
+          </div>
+        </article>
+
+        <!--
+        <article class="paper placeholder-paper">
+          <div class="paper-venue">preprint</div>
+          <div class="paper-body">
+            <h3>Future project title</h3>
+            <p class="authors">Add authors here.</p>
+            <p>Add a short, one-sentence description of the project here.</p>
+            <div class="paper-links">
+              <a href="#">arXiv</a>
+              <a href="#">Code</a>
+              <a href="#">Project page</a>
+            </div>
+          </div>
+        </article>
+        -->
+      </section>
+
+      <section class="profile-links-section" aria-label="Profile links">
+        <a href="mailto:yuyuanchen@math.harvard.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=7YJp_lIAAAAJ&hl=en">Google Scholar</a>
+        <a href="https://github.com/yuyuanchen0">GitHub</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; <span id="year">2026</span> Yuyuan Chen.</span>
+      <span>Built for GitHub Pages.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
