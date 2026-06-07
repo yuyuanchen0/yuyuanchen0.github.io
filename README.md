@@ -1,6 +1,10 @@
 # Yuyuan Chen personal website
 
-Static draft for a GitHub Pages personal website.
+Source code for my personal academic website:
+
+https://yuyuanchen0.github.io/
+
+I am a mathematics PhD student at Harvard University advised by Michael Albergo. My current interests include generative modeling, flow and diffusion models, robotics, and scalable algorithms for generative systems.
 
 ## Files
 
